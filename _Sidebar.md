@@ -1,0 +1,26 @@
+**[Datadog Log Management SDKs](Home)**
+
+- [Docs site](https://grow-codes-packages.github.io/datadog-logs/)
+- [Repository](https://github.com/grow-codes-packages/datadog-logs)
+
+- [Api](Api)
+- [Client](Client)
+- [Compatibility](Compatibility)
+- [Configuration](Configuration)
+- [Docker Testing](Docker-Testing)
+- [Errors](Errors)
+- [Functions](Functions)
+- [Hooks](Hooks)
+- [Overview](Overview)
+- [Install](Install)
+- [License](License)
+- [Logging](Logging)
+- [Quickstart](Quickstart)
+- [Redaction](Redaction)
+- [Troubleshooting](Troubleshooting)
+- **Functions**
+  - [Client](Functions-Client)
+  - [Intake](Functions-Intake)
+  - [Log Client](Functions-Log-Client)
+  - [Query](Functions-Query)
+  - [Search](Functions-Search)
